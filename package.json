@@ -1,6 +1,6 @@
 {
   "name": "@forgedevstack/forge-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Tiny helper for building API-key stdio MCP servers: typed tools with plain JSON schemas, one-call setup.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
